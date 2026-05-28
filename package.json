@@ -10,7 +10,7 @@
     "typecheck": "turbo run typecheck"
   },
   "devDependencies": {
-    "turbo": "^2.4.0",
+    "turbo": "^2.9.14",
     "vitest": "^3.0.0"
   },
   "pnpm": {
